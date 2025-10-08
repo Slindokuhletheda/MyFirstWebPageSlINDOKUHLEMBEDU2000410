@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math in the Real World</title>
+	 <link rel="stylesheet" href="styles/normalize.css">
+	<style>
+  /* General Page Styles */
+  body {
+    font-family: sans-serif;
+    background-color: #ffffff; /* White background */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+  }
+
+  h1, h2 {
+    text-align: center;
+  }
+
+  h2 {
+    color: #0a3d62; /* Darker headings for sections */
+    margin-top: 40px;
+    margin-bottom: 20px;
+  }
+
+  /* Header & Footer */
+  header {
+    background-color: #2ecc71; /* Greenish header */
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+
+  footer {
+    background-color: #556b2f; /* Dark avocado color */
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+    box-shadow: 0 -4px 6px rgba(0,0,0,0.1);
+  }
+
+  /* Navigation */
+  nav {
+    background-color: #27ae60; /* Slightly darker green */
+    padding: 10px 0;
+    text-align: center;
+  }
+
+  nav li {
+    display: inline;
+    margin: 0 15px;
+    list-style: none;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: lime; /* Lime hyperlinks */
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  nav a:hover, nav a.current {
+    background-color: #1abc9c;
+    color: #ffffff;
+  }
+
+  /* Sections & Cards */
+  section {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .card, .fun-section {
+    background-color: #f0f9f5;
+    border-left: 5px solid #2ecc71;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .card:hover, .fun-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+  }
+
+  /* Lists inside fun-section */
+  .fun-section ul {
+    list-style: disc;
+    margin-left: 20px;
+    padding-left: 0;
+  }
+
+  .fun-section ul li a {
+    color: lime;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .fun-section ul li a:hover {
+    color: #1abc9c;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    nav li {
+      display: block;
+      margin: 10px 0;
+    }
+  }
+</style>
+
+   
+</head>
+<body>
+
+    <header>
+        <h1>Math in the Real World</h1>
+    </header>
+	<nav>
+	  <li><a href="Home Page.html">Home</a></li>
+          <li><a href="History of Mathematics and Famous Mathematicians.html">History of Mathematics and Famous Mathematicians</a></li>
+          <li><a href="Mathematical Fields Topics and Recent Discoveries.html">Mathematical Fields Topics and Recent Discoveries</a></li>
+          <li><a href="Learn Mathematics and Mathematics in Education.html">Mathematics in education</a></li>
+		  <li><a href="Math in Real World.html" class="current">Math in Real World</a></li>
+          <li><a href="Fun Facts and Information.html">Fun Facts!</a></li>
+	 <nav>
+
+
+    <section>
+        <h2>Math in Technology</h2>
+        <div class="card">
+            Mathematics is the backbone of modern technology. From computer graphics, search engine algorithms, GPS positioning, to machine learning and artificial intelligence — all are built upon linear algebra, calculus, probability, and discrete math. Boolean logic enables computers to function, while algorithms define how efficiently software operates.
+        </div>
+    </section>
+
+    <section>
+        <h2>Math in Engineering</h2>
+        <div class="card">
+            Engineering disciplines rely heavily on mathematical models to solve real-world problems. Civil engineers use geometry and calculus to design structures, mechanical engineers apply differential equations for motion and force, and electrical engineers use complex numbers and signal processing. Math is essential in simulations, control systems, and error analysis.
+        </div>
+    </section>
+
+    <section>
+        <h2>Math in Finance</h2>
+        <div class="card">
+            Finance relies on math for risk assessment, pricing, forecasting, and optimizing investment strategies. Compound interest, annuities, derivatives, and statistical models are central to banking, portfolio management, and trading. Quantitative analysts use stochastic calculus and linear programming to model financial markets.
+        </div>
+    </section>
+
+    <section>
+        <h2>Math in Economics</h2>
+        <div class="card">
+            Economists use mathematical tools to analyze resource allocation, market behavior, and economic growth. Game theory models strategic decisions, calculus models supply-demand curves, and statistics help test economic hypotheses. Linear algebra and optimization are used to solve multi-variable economic models.
+        </div>
+    </section>
+
+    <section>
+        <h2>Math in Art, Music, and Nature</h2>
+        <div class="card">
+            Mathematics finds beauty in symmetry, patterns, and proportions. The golden ratio appears in architecture and art. Fractals describe complex patterns in nature (like snowflakes, trees, coastlines). In music, frequencies, scales, and harmonics follow mathematical ratios. Geometry is used in tessellations and visual art design.
+        </div>
+    </section>
+
+    <section>
+        <h2>Math in Cybersecurity</h2>
+        <div class="card">
+            Cybersecurity uses number theory, probability, and computational complexity to secure data. Concepts like modular arithmetic and hashing are used to detect intrusions, encrypt passwords, and ensure safe communication. Mathematical algorithms evaluate vulnerabilities and help build resilient systems.
+        </div>
+    </section>
+
+    <section>
+        <h2>Math in Cryptography</h2>
+        <div class="card">
+            Cryptography is the science of secure communication, based entirely on mathematics. RSA encryption uses prime factorization, while elliptic curve cryptography (ECC) offers security with smaller keys. Quantum cryptography, a rising field, is rooted in advanced linear algebra and probability theory.
+        </div>
+    </section>
+
+    <section>
+        <h2>Problems of the Week</h2>
+        <div class="fun-section">
+            <strong>Problem #1:</strong> A train leaves City A at 80 km/h. One hour later, another train leaves City B at 100 km/h in the same direction. How long will it take for the second train to catch up?<br><br>
+            <strong>Problem #2:</strong> Find two prime numbers that add up to 40.
+        </div>
+    </section>
+
+    <section>
+        <h2>Puzzles & Brain Teasers</h2>
+        <div class="fun-section">
+            <strong>Puzzle:</strong> I am a 3-digit number. My tens digit is five more than my units digit. My hundreds digit is eight less than my tens digit. What number am I?<br><br>
+            <strong>Brain Teaser:</strong> A farmer has 17 sheep. All but 9 run away. How many sheep does he have left?
+        </div>
+    </section>
+
+    <section>
+        <h2>Interactive Calculators</h2>
+        <div class="fun-section">
+            Try these tools to explore math in action:
+            <ul>
+                <li><a href="https://www.desmos.com/calculator" target="_blank">Graphing Calculator (Desmos)</a></li>
+                <li><a href="https://www.symbolab.com/" target="_blank">Equation Solver (Symbolab)</a></li>
+                <li><a href="https://www.calculatorsoup.com/" target="_blank">Finance & Math Calculators</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>Visualizations</h2>
+        <div class="fun-section">
+            Math visualizations can make complex concepts understandable:
+            <ul>
+                <li><a href="https://mathigon.org/visualizations" target="_blank">Mathigon Interactive Visuals</a></li>
+                <li><a href="https://www.3blue1brown.com/" target="_blank">3Blue1Brown's Animated Math</a></li>
+                <li><a href="https://www.geogebra.org/" target="_blank">GeoGebra - Geometry & Algebra Visual Tools</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 The History of Mathematics,the never ending journey. All rights reserved.Created By Slindokuhle Mbedu.
+    </footer>
+
+</body>
+</html>
